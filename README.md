@@ -1,4 +1,4 @@
-🐱 Cat Translator (猫语通讯接口)
+🐱 Cat Translator (猫咪翻译器)
 
 A Bio-Acoustic Translation System for Feline-Human Communication.
 👤 Author
